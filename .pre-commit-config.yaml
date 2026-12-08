@@ -24,6 +24,7 @@ repos:
         exclude: |
           (?ix)^(
             \{\{\ cookiecutter\.subject_name\ \}\}\ \{\{\ cookiecutter\.subject_name_english\ \}\}/\.github/workflows/.*
+            |\{\{\ cookiecutter\.subject_name\ \}\}\ \{\{\ cookiecutter\.subject_name_english\ \}\}/compose.yml
           )$
       - id: detect-aws-credentials
         args:
@@ -75,6 +76,7 @@ repos:
         exclude: |
           (?ix)^(
             \{\{\ cookiecutter\.subject_name\ \}\}\ \{\{\ cookiecutter\.subject_name_english\ \}\}/\.github/workflows/.*
+            |\{\{\ cookiecutter\.subject_name\ \}\}\ \{\{\ cookiecutter\.subject_name_english\ \}\}/compose.yml
           )$
 
   # Check EditorConfig style compliance
