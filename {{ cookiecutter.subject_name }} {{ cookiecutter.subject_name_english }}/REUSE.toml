@@ -16,5 +16,5 @@ path = [
     "*.README.md",
     "**/README.md"
 ]
-SPDX-FileCopyrightText = '{{ cookiecutter.__project_copyright_year }} 自由知識創作平台協作者'
+SPDX-FileCopyrightText = '{{ cookiecutter.__subject_copyright_year }} 自由知識創作平台協作者'
 SPDX-License-Identifier = 'CC-BY-SA-4.0+'

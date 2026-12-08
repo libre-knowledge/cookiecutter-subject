@@ -3,7 +3,7 @@
     "subject_name_english": "Unnamed subject",
     "subject_slug": "{{ cookiecutter.subject_name_english.lower().replace(' ', '-') }}",
     "subject_summary": "(A brief description of the project)",
-    "__project_copyright_year": "{% now 'utc', '%Y' %}",
+    "__subject_copyright_year": "{% now 'utc', '%Y' %}",
     "_jinja2_env_vars": {
         "comment_start_string": "{##########DISABLED#########"
     },
