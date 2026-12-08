@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: CC-BY-SA-4.0
 
 [project]
-identifier = "{{ cookiecutter.project_slug }}"
+identifier = "{{ cookiecutter.subject_slug }}"
 display_name = "{{ cookiecutter.subject_name }} {{ cookiecutter.subject_name_english }}"
 description = "{{ cookiecutter.project_summary }}"
 topics = [

@@ -9,4 +9,4 @@
 
 本主題為[自由知識協作平台](https://gitlab.com/libre-knowledge/libre-knowledge)的一部分，除部份特別標註之經合理使用(fair use)原則使用的內容外允許公眾於 [4.0 國際版（或其更近期版本之）Creative Commons 姓名標示-相同方式分享 授權條款](https://creativecommons.org/licenses/by-sa/4.0/) 授權範圍內自由使用
 
-如有任何問題，歡迎於本主題的[議題追蹤系統](https://gitlab.com/libre-knowledge/{{ cookiecutter.project_slug }}/-/issues)創建新議題反饋
+如有任何問題，歡迎於本主題的[議題追蹤系統](https://gitlab.com/libre-knowledge/{{ cookiecutter.subject_slug }}/-/issues)創建新議題反饋
