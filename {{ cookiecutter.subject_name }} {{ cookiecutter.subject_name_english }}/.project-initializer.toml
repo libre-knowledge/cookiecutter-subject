@@ -6,7 +6,7 @@
 [project]
 identifier = "{{ cookiecutter.subject_slug }}"
 display_name = "{{ cookiecutter.subject_name }} {{ cookiecutter.subject_name_english }}"
-description = "{{ cookiecutter.project_summary }}"
+description = "{{ cookiecutter.subject_summary }}"
 topics = [
     "lkcp",
     "lkcp-topics",
