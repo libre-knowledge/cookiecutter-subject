@@ -7,5 +7,11 @@
     "_jinja2_env_vars": {
         "comment_start_string": "{##########DISABLED#########"
     },
-    "_extensions": ["cookiecutter.extensions.TimeExtension"]
+    "_extensions": ["cookiecutter.extensions.TimeExtension"],
+    "__prompts__": {
+        "subject_name": "請輸入主題名稱",
+        "subject_name_english": "請輸入主題英文名稱",
+        "subject_slug": "請輸入主題縮寫",
+        "subject_summary": "請輸入主題簡要描述"
+    }
 }
